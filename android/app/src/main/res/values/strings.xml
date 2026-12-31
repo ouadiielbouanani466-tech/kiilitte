@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kiilitte</string>
+    <string name="title_activity_main">Kiilitte</string>
+    <string name="package_name">com.kiilitte.game</string>
+    <string name="custom_url_scheme">com.kiilitte.game</string>
+</resources>
